@@ -1,8 +1,9 @@
 {
-  "name": "master-global-education",
-  "version": "1.0.0",
-  "private": true,
-  "description": "AI study companion powered by Claude",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/server.js"
+    }
+  ]
 }
