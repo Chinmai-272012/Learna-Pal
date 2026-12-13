@@ -1,9 +1,9 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/server.js"
-    }
-  ]
+"name": "learna-pal",
+"version": "1.0.0",
+"main": "server.js",
+"scripts": {
+"start": "node server.js",
+"build": "node server.js"
+}
 }
